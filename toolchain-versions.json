@@ -2,6 +2,6 @@
     "cmake": "3.31.6",
     "ndk": " 28.0.13004108",
     "platform": 23,
-    "prebuilder": "02d6db840f9df1201d96e98c9fce1ad6c7d59e77",
+    "prebuilder": "acb873aac58d3c27a899661b0e0e5b018545606d",
     "rust": "1.92.0"
 }
